@@ -1,0 +1,28 @@
+📊 Análisis de Campañas de Marketing
+
+## 📌 Descripción del Proyecto
+Este proyecto realiza un análisis exploratorio de datos (EDA) sobre campañas de marketing con el objetivo de evaluar el desempeño según el tipo de campaña, los canales utilizados y el costo de adquisición. El análisis busca identificar patrones y generar insights que ayuden a mejorar la toma de decisiones en estrategias de marketing digital.
+
+## 🎯 Objetivos
+- Analizar el ROI promedio por tipo de campaña
+- Evaluar la tasa de conversión por canal
+- Explorar la relación entre el costo de adquisición y el ROI
+- Obtener insights accionables para la optimización de campañas de marketing
+
+## 🛠 Herramientas y Tecnologías
+- Python
+- Pandas
+- Matplotlib
+- Jupyter Notebook
+
+## 📈 Principales Hallazgos
+- El ROI se mantiene relativamente constante entre los diferentes tipos de campaña, con un ligero mejor desempeño en campañas de Influencer y Search.
+- Las tasas de conversión son muy similares entre los distintos canales analizados.
+- Un mayor costo de adquisición no garantiza necesariamente un mayor ROI.
+
+## 📂 Archivos del Proyecto
+- `analysis.ipynb`: Notebook principal con el análisis de datos
+- `marketing_campaign_dataset.xlsx`: Dataset utilizado para el análisis
+
+## 👤 Autora
+**Isbeth Hernandez**
